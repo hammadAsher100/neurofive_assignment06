@@ -1,0 +1,18 @@
+AI Engineer Intern
+
+We are looking for an AI Engineer Intern to help build production oriented AI features.
+
+Responsibilities:
+• Build Python based AI and machine learning applications
+• Work with LLM APIs and structured model outputs
+• Develop REST APIs and integrate AI services into applications
+• Experiment with retrieval augmented generation and vector databases
+• Containerize applications with Docker
+• Collaborate using Git and write maintainable code
+• Deploy services to cloud infrastructure
+
+Preferred:
+• Experience with FastAPI or Django
+• Familiarity with PostgreSQL
+• Experience with machine learning and deep learning
+• Understanding of evaluation, testing, and production AI workflows

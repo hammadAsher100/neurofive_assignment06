@@ -1,0 +1,25 @@
+Hammad Khan
+Software Engineering Student | AI & ML Engineer
+
+SUMMARY
+Software engineering student building AI and machine learning applications with Python.
+Experienced with computer vision, NLP, RAG, APIs, Docker, and cloud deployment.
+
+SKILLS
+Python, C++, C#, Java, SQL, FastAPI, Django, Streamlit, Docker, Git, PostgreSQL,
+scikit-learn, XGBoost, TensorFlow, PyTorch, LangChain, RAG, REST APIs, AWS
+
+PROJECTS
+MediMind AI
+Built an AI health information platform using Django, FastAPI, PostgreSQL, Qdrant,
+Docker, MLflow, Prometheus, Grafana, and Nginx. Added ML prediction workflows and
+plain language explanations.
+
+Knee Abnormality Detection
+Developed a computer vision pipeline for knee MRI classification. Performed dataset
+audits, cross validation, ensemble experiments, feature extraction, and inference
+optimization.
+
+AI & Data Science Projects
+Built projects covering deep learning, NLP, computer vision, retrieval augmented
+generation, and AI deployment.
